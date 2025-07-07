@@ -30,3 +30,9 @@
 [003-main]: https://github.com/codedeliveryservice/Reckless/commit/377c67d6134182a053563245df7d1060c5a076fd
 [003-base]: https://github.com/codedeliveryservice/Reckless/commit/268e9385de8f3ca5f1834a2e44878493497ede82
 [003-diff]: https://github.com/codedeliveryservice/Reckless/compare/268e9385...377c67d6
+
+[004-stc]: https://recklesschess.space/test/6238
+[004-ltc]: 
+[004-main]: 
+[004-base]: 
+[004-diff]: 
