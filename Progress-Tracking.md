@@ -6,7 +6,7 @@ This page tracks measurable progress over time using the distributed testing fra
 | :------------ | :--------------------------------------------------------------------------------------------- |
 | `Elo ± σ`     | Estimated Elo difference relative to baseline with uncertainty                                 |
 | `nElo`        | Normalized Elo to the case where the draw → 0, in the simple case: `Elo / sqrt(1 - draw_rate)` |
-| `Ptnml`       | Pentanomial distribution of game pairs: (LL, LD, DD, WD, WW).                                  |
+| `Ptnml`       | Pentanomial distribution of game pairs: (LL, LD, DD, WD, WW)                                   |
 | `Pairs Ratio` | Won/lost ratio of game pairs                                                                   |
 | `Draw Ratio`  | Fraction of games that were drawn                                                              |
 
