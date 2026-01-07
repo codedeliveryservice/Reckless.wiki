@@ -22,9 +22,16 @@ The base for all tests below is [Reckless v0.8.0][007-base].
 
 | Date | STC | LTC | Notes |
 | :--: | :-: | :-: | :---: |
+| 2026-01-07 | Elo: [48.54 +- 2.54][010-stc] <br> <sub>nElo: 93.17 ± 4.80 <br> Ptnml: 59, 1312, 4671, 3827, 199 <br> Pairs Ratio: 2.94 <br> Draw Ratio: 0.46</sub> | Elo: [55.24 ± 3.32][010-ltc] <br> <sub>nElo: 115.24 ± 6.80 <br> Ptnml: 3, 562, 2315, 2107, 20 <br> Pairs Ratio: 3.76 <br> Draw Ratio: 0.46</sub>  | [main-pgo][010-main] vs. [v0.8.0][010-base] <br> <sub>[\[differences\]][010-diff] `218`</sub> |
 | 2025-12-06 | Elo: [30.09 ± 2.56][009-stc] <br> <sub>nElo: 56.71 ± 4.80 <br> Ptnml: 59, 1751, 4800, 3267, 169 <br> Pairs Ratio: 1.90 <br> Draw Ratio: 0.48</sub> | Elo: [31.38 ± 3.35][009-ltc] <br> <sub>nElo: 64.29 ± 6.81 <br> Ptnml: 5, 782, 2540, 1655, 19 <br> Pairs Ratio: 2.13 <br> Draw Ratio: 0.51</sub>  | [main][009-main] vs. [v0.8.0][009-base] <br> <sub>[\[differences\]][009-diff] `166`</sub> |
 | 2025-11-09 | Elo: [26.52 ± 2.51][008-stc] <br> <sub>nElo: 51.10 ± 4.81 <br> Ptnml: 54, 1776, 4891, 3200, 106 <br> Pairs Ratio: 1.81 <br> Draw Ratio: 0.49</sub> | Elo: [21.18 ± 3.33][008-ltc] <br> <sub>nElo: 43.43 ± 6.81 <br> Ptnml: 4, 896, 2599, 1491, 11 <br> Pairs Ratio: 1.67 <br> Draw Ratio: 0.52</sub>  | [main][008-main] vs. [v0.8.0][008-base] <br> <sub>[\[differences\]][008-diff] `116`</sub> |
 | 2025-10-02 | Elo: [16.75 ± 2.52][007-stc] <br> <sub>nElo: 32.04 ± 4.80 <br> Ptnml: 53, 2034, 4976, 2881, 114 <br> Pairs Ratio: 1.44 <br> Draw Ratio: 0.49</sub> | Elo: [17.05 ± 3.34][007-ltc] <br> <sub>nElo: 34.81 ± 6.80 <br> Ptnml: 3, 960, 2606, 1436, 11 <br> Pairs Ratio: 1.50 <br> Draw Ratio: 0.52</sub>  | [main][007-main] vs. [v0.8.0][007-base] <br> <sub>[\[differences\]][007-diff] `62`</sub> |
+
+[010-stc]: https://recklesschess.space/test/10484
+[010-ltc]: https://recklesschess.space/test/10485
+[010-main]: https://github.com/codedeliveryservice/Reckless/commit/43000f32556d33fc1c9fefac41927ea366d552a7
+[010-base]: https://github.com/codedeliveryservice/Reckless/commit/697e8a2cf66947c404cbc96438a0ce21966f593b
+[010-diff]: https://github.com/codedeliveryservice/Reckless/compare/697e8a2c...43000f32
 
 [009-stc]: https://recklesschess.space/test/9649
 [009-ltc]: https://recklesschess.space/test/9650
