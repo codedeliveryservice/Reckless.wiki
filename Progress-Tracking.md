@@ -16,17 +16,37 @@ This page tracks measurable progress over time using the distributed testing fra
 - `LTC` 40.0+0.4s, 1 thread, 64MB hash
 - `UHO_Lichess_4852_v1.epd` opening book
 
-## Current Test Results (v0.9.0-dev)
+## Current Test Results (v0.10.0-dev)
+
+The base for all tests below is [Reckless v0.9.0][013-base].
+
+| Date | STC | LTC | Notes |
+| :--: | :-: | :-: | :---: |
+| 2026-04-01 | Elo: [6.17 ± 2.49][013-stc] <br> <sub>nElo: 11.87 ± 4.78 <br> Ptnml: 86, 2250, 5073, 2662, 60 <br> Pairs Ratio: 1.17 <br> Draw Ratio: 0.50</sub> | Elo: [8.18 ± 3.31][013-ltc] <br> <sub>nElo: 16.84 ± 6.80 <br> Ptnml: 4, 1051, 2669, 1279, 8 <br> Pairs Ratio: 1.22 <br> Draw Ratio: 0.53</sub>  | [main][013-main] vs. [v0.9.0][013-base] <br> <sub>[\[differences\]][013-diff] `97`</sub> |
+
+[013-stc]: https://recklesschess.space/test/12897
+[013-ltc]: https://recklesschess.space/test/12898
+[013-main]: https://github.com/codedeliveryservice/Reckless/commit/8aae7d3c7d40fc760a39276d64cc9956b69d2967
+[013-base]: https://github.com/codedeliveryservice/Reckless/commit/0e92358f5acd66e5ac77b1bf558202e47c515435
+[013-diff]: https://github.com/codedeliveryservice/Reckless/compare/0e92358f...8aae7d3c
+
+## Test Results (v0.9.0-dev)
 
 The base for all tests below is [Reckless v0.8.0][007-base].
 
 | Date | STC | LTC | Notes |
 | :--: | :-: | :-: | :---: |
-| 2026-02-05 | Elo: [56.90 ± 2.52][011-stc] <br> <sub>nElo: 110.83 ± 4.81 <br> Ptnml: 28, 1201, 4487, 4088, 210 <br> Pairs Ratio: 3.50 <br> Draw Ratio: 0.45</sub> | Elo: [57.22 ± 3.30][011-ltc] <br> <sub>nElo: 120.08 ± 6.80 <br> Ptnml: 1, 536, 2331, 2119, 28 <br> Pairs Ratio: 4.00 <br> Draw Ratio: 0.46</sub>  | [main-pgo][011-main] vs. [v0.8.0][011-base] <br> <sub>[\[differences\]][010-diff] `260`</sub> |
+| 2026-03-01 | | Elo: [62.40 ± 3.31][012-ltc] <br> <sub>nElo: 131.41 ± 6.81 <br> Ptnml: 1, 491, 2275, 2196, 37 <br> Pairs Ratio: 4.54 <br> Draw Ratio: 0.46</sub>  | [main][012-main] vs. [v0.8.0][012-base] <br> <sub>[\[differences\]][012-diff] `293`</sub> |
+| 2026-02-05 | Elo: [56.90 ± 2.52][011-stc] <br> <sub>nElo: 110.83 ± 4.81 <br> Ptnml: 28, 1201, 4487, 4088, 210 <br> Pairs Ratio: 3.50 <br> Draw Ratio: 0.45</sub> | Elo: [57.22 ± 3.30][011-ltc] <br> <sub>nElo: 120.08 ± 6.80 <br> Ptnml: 1, 536, 2331, 2119, 28 <br> Pairs Ratio: 4.00 <br> Draw Ratio: 0.46</sub>  | [main-pgo][011-main] vs. [v0.8.0][011-base] <br> <sub>[\[differences\]][011-diff] `260`</sub> |
 | 2026-01-07 | Elo: [48.54 ± 2.54][010-stc] <br> <sub>nElo: 93.17 ± 4.80 <br> Ptnml: 59, 1312, 4671, 3827, 199 <br> Pairs Ratio: 2.94 <br> Draw Ratio: 0.46</sub> | Elo: [55.24 ± 3.32][010-ltc] <br> <sub>nElo: 115.24 ± 6.80 <br> Ptnml: 3, 562, 2315, 2107, 20 <br> Pairs Ratio: 3.76 <br> Draw Ratio: 0.46</sub>  | [main-pgo][010-main] vs. [v0.8.0][010-base] <br> <sub>[\[differences\]][010-diff] `218`</sub> |
 | 2025-12-06 | Elo: [30.09 ± 2.56][009-stc] <br> <sub>nElo: 56.71 ± 4.80 <br> Ptnml: 59, 1751, 4800, 3267, 169 <br> Pairs Ratio: 1.90 <br> Draw Ratio: 0.48</sub> | Elo: [31.38 ± 3.35][009-ltc] <br> <sub>nElo: 64.29 ± 6.81 <br> Ptnml: 5, 782, 2540, 1655, 19 <br> Pairs Ratio: 2.13 <br> Draw Ratio: 0.51</sub>  | [main][009-main] vs. [v0.8.0][009-base] <br> <sub>[\[differences\]][009-diff] `166`</sub> |
 | 2025-11-09 | Elo: [26.52 ± 2.51][008-stc] <br> <sub>nElo: 51.10 ± 4.81 <br> Ptnml: 54, 1776, 4891, 3200, 106 <br> Pairs Ratio: 1.81 <br> Draw Ratio: 0.49</sub> | Elo: [21.18 ± 3.33][008-ltc] <br> <sub>nElo: 43.43 ± 6.81 <br> Ptnml: 4, 896, 2599, 1491, 11 <br> Pairs Ratio: 1.67 <br> Draw Ratio: 0.52</sub>  | [main][008-main] vs. [v0.8.0][008-base] <br> <sub>[\[differences\]][008-diff] `116`</sub> |
 | 2025-10-02 | Elo: [16.75 ± 2.52][007-stc] <br> <sub>nElo: 32.04 ± 4.80 <br> Ptnml: 53, 2034, 4976, 2881, 114 <br> Pairs Ratio: 1.44 <br> Draw Ratio: 0.49</sub> | Elo: [17.05 ± 3.34][007-ltc] <br> <sub>nElo: 34.81 ± 6.80 <br> Ptnml: 3, 960, 2606, 1436, 11 <br> Pairs Ratio: 1.50 <br> Draw Ratio: 0.52</sub>  | [main][007-main] vs. [v0.8.0][007-base] <br> <sub>[\[differences\]][007-diff] `62`</sub> |
+
+[012-ltc]: https://recklesschess.space/test/11785
+[012-main]: https://github.com/codedeliveryservice/Reckless/commit/e034a3562a8c467a883b7807d41510ed11aa892f
+[012-base]: https://github.com/codedeliveryservice/Reckless/commit/697e8a2cf66947c404cbc96438a0ce21966f593b
+[012-diff]: https://github.com/codedeliveryservice/Reckless/compare/697e8a2c...e034a356
 
 [011-stc]: https://recklesschess.space/test/11222
 [011-ltc]: https://recklesschess.space/test/11223
@@ -58,7 +78,7 @@ The base for all tests below is [Reckless v0.8.0][007-base].
 [007-base]: https://github.com/codedeliveryservice/Reckless/commit/697e8a2cf66947c404cbc96438a0ce21966f593b
 [007-diff]: https://github.com/codedeliveryservice/reckless/compare/697e8a2c...dff457ee
 
-## Historical Test Results (prior to v0.8.0)
+## Test Results (prior to v0.8.0)
 
 The base for all tests below is commit [268e9385de8f3ca5f1834a2e44878493497ede82][001-base].
 
