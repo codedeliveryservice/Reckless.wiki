@@ -17,7 +17,7 @@ make x64-check
 
 This checks three Linux x86_64 configurations:
 
-- scalar (`x86-64`)
+- Scalar (`x86-64`)
 - AVX2 (`x86-64-v3`)
 - AVX512 (`x86-64-v4`)
 
