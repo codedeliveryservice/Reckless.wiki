@@ -22,7 +22,14 @@ The base for all tests below is [Reckless v0.9.0][013-base].
 
 | Date | STC | LTC | Notes |
 | :--: | :-: | :-: | :---: |
+| 2026-05-01 | Elo: [12.11 ± 2.55][014-stc] <br> <sub>nElo: 22.88 ± 4.81 <br> Ptnml: 89, 2108, 4926, 2783, 100 <br> Pairs Ratio: 1.31 <br> Draw Ratio: 0.49</sub> | Elo: [12.13 ± 3.31][014-ltc] <br> <sub>nElo: 24.99 ± 6.81 <br> Ptnml: 7, 984, 2673, 1327, 10 <br> Pairs Ratio: 1.35 <br> Draw Ratio: 0.53</sub>  | [main][014-main] vs. [v0.9.0][014-base] <br> <sub>[\[differences\]][014-diff] `191`</sub> |
 | 2026-04-01 | Elo: [6.17 ± 2.49][013-stc] <br> <sub>nElo: 11.87 ± 4.78 <br> Ptnml: 86, 2250, 5073, 2662, 60 <br> Pairs Ratio: 1.17 <br> Draw Ratio: 0.50</sub> | Elo: [8.18 ± 3.31][013-ltc] <br> <sub>nElo: 16.84 ± 6.80 <br> Ptnml: 4, 1051, 2669, 1279, 8 <br> Pairs Ratio: 1.22 <br> Draw Ratio: 0.53</sub>  | [main][013-main] vs. [v0.9.0][013-base] <br> <sub>[\[differences\]][013-diff] `97`</sub> |
+
+[014-stc]: https://recklesschess.space/test/14135
+[014-ltc]: https://recklesschess.space/test/14136
+[014-main]: https://github.com/codedeliveryservice/Reckless/commit/7300f044812d80397960e3a27a4f085e9487419a
+[014-base]: https://github.com/codedeliveryservice/Reckless/commit/0e92358f5acd66e5ac77b1bf558202e47c515435
+[014-diff]: https://github.com/codedeliveryservice/Reckless/compare/0e92358f...7300f044
 
 [013-stc]: https://recklesschess.space/test/12897
 [013-ltc]: https://recklesschess.space/test/12898
